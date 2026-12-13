@@ -1,0 +1,6 @@
+{
+  "name": "EMAN COLLECTION",
+  "description": "Beauty • Fashion • Lifestyle — Luxury Ladies Bags, Cosmetics, Artificial Jewellery, Watches & Ladies Dress with Nationwide Delivery across Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
